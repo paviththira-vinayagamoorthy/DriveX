@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body {
+  background-color: var(--color-slate-950);
+  color: var(--color-slate-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body::selection {
+  background-color: var(--color-blue-500);
+  color: #ffffff;
+}
+
+/* Glassmorphism Effect Class */
+.glass-panel {
+  background-color: rgb(15 23 42 / 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(30 41 59 / 0.8);
+  border-radius: 1rem;
+}
