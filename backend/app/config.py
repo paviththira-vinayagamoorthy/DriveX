@@ -13,7 +13,7 @@ class Settings(BaseSettings):
 
     admin_email: str = "admin@vehiclerental.com"
 
-    admin_password: str = "Admin@12345"
+    admin_password: str
 
     model_config = SettingsConfigDict(
         env_file=".env",

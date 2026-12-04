@@ -75,7 +75,7 @@ def get_vehicles(
 
     if availability:
         query = query.filter(
-            Vehicle.availability_status == availability
+            Vehicle.status == availability
         )
 
     return query.all()
@@ -201,8 +201,7 @@ def delete_vehicle(
             detail="Vehicle not found"
         )
 
-    vehicle.vehicle_status = "Inactive"
-    vehicle.availability_status = "Unavailable"
+    vehicle.status = "Inactive"
 
     db.commit()
 

@@ -31,9 +31,7 @@ class VehicleCreate(BaseModel):
 
     color: str | None = None
 
-    availability_status: str = "Available"
-
-    vehicle_status: str = "Available"
+    status: str = "Available"
 
 
 class VehicleUpdate(BaseModel):
@@ -51,8 +49,7 @@ class VehicleUpdate(BaseModel):
     image_url: str | None = None
     mileage: float | None = None
     color: str | None = None
-    availability_status: str | None = None
-    vehicle_status: str | None = None
+    status: str | None = None
 
 
 class VehicleResponse(VehicleCreate):

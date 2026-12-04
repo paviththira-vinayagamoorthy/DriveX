@@ -17,8 +17,11 @@ export default function AdminDashboard() {
   useEffect(() => {
     const fetchAdminStats = async () => {
       try {
-        const response = await API.get('/admin/stats');
-        setStats(response.data);
+        const response = await API.get('/dashboard/admin');
+        setStats({
+          ...response.data.statistics,
+          total_revenue: response.data.statistics.total_revenue ?? 0,
+        });
       } catch (err) {
         console.error('Failed to load stats', err);
       } finally {

@@ -1,7 +1,9 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: process.env.NODE_ENV === 'production' ? '/api' : 'http://localhost:8000/api',
+  baseURL: import.meta.env.VITE_API_BASE_URL || (
+    import.meta.env.PROD ? '/api' : 'http://localhost:8000/api'
+  ),
 });
 
 // Auto attaching JWT token for protected requests

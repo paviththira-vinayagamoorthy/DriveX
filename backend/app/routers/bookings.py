@@ -61,7 +61,7 @@ def create_booking(
             detail="Vehicle not found"
         )
 
-    if vehicle.vehicle_status != "Available":
+    if vehicle.status != "Available":
 
         raise HTTPException(
             status_code=400,

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+**/dist/
+build/
+
+# Logs and editors
+*.log
+.vscode/
+.idea/
+.DS_Store
